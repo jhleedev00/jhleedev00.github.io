@@ -4717,6 +4717,21 @@ body {
   }
 }
 
+@media screen and (min-width: 961px) {
+  #proj-warehouse .featured-story-grid,
+  #proj-warehouse .featured-detail-grid {
+    align-items: stretch !important;
+  }
+
+  #proj-warehouse .featured-detail-points {
+    grid-template-rows: repeat(3, minmax(min-content, 1fr)) !important;
+  }
+
+  #proj-warehouse .featured-media-grid-page1 {
+    align-content: space-between !important;
+  }
+}
+
 @media print {
   #skills .tech-table-card {
     flex-shrink: 0 !important;
