@@ -4364,17 +4364,17 @@ body {
 
 .print-project-note { display: none; }
 @media print {
-  /* Keep the skills table and four application cards on the same A4 page with balanced distribution. */
+  /* Keep the skills table compact at the top of its A4 page without stretching. */
   #skills {
     zoom: 1;
     break-inside: avoid-page;
     page-break-inside: avoid;
-    height: 255mm;
-    min-height: 255mm;
+    height: auto;
+    min-height: 0;
     box-sizing: border-box;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: flex-start;
   }
   #skills .tech-table-card { margin-bottom: 4mm !important; }
   #skills .tech-stack-table td { padding: 2mm 3.5mm !important; }
