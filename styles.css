@@ -2106,6 +2106,11 @@ section[id] {
   display: block;
 }
 
+.exp-company-logo--brils {
+  max-width: 84px;
+  max-height: 22px;
+}
+
 .exp-company-info {
   display: flex;
   flex-direction: column;
@@ -3556,6 +3561,7 @@ body {
   .profile-experience .exp-header { flex-direction: column; align-items: flex-start; gap: 6px; padding-bottom: 10px; margin-bottom: 10px; }
   .profile-experience .exp-logo-link { height: 42px; padding: 4px 10px; }
   .profile-experience .exp-company-logo { max-height: 30px; max-width: 112px; }
+  .profile-experience .exp-company-logo--brils { max-height: 18px; max-width: 72px; }
   .profile-experience .exp-company { font-size: 16px; }
   .profile-experience .exp-item + .exp-item { margin-top: 16px; padding-top: 16px; }
 }
@@ -3568,6 +3574,7 @@ body {
   .profile-experience .exp-company-group { gap: 2.5mm; flex-wrap: nowrap; min-width: 0; }
   .profile-experience .exp-logo-link { height: 9mm; padding: 0.8mm 1.8mm; border-radius: 1.5mm; flex-shrink: 0; }
   .profile-experience .exp-company-logo { max-height: 7mm; max-width: 28mm; }
+  .profile-experience .exp-company-logo--brils { max-height: 5mm; max-width: 20mm; }
   .profile-experience .exp-company { font-size: 9.5pt; margin: 0; }
   .profile-experience .exp-dept,
   .profile-experience .exp-company-sub,
