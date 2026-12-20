@@ -4356,6 +4356,12 @@ body {
 }
 
 /* PDF-only density pass: retain the existing pages, media ratios and web layout. */
+.print-only-media { display: none; }
+@media print {
+  .screen-only-media { display: none !important; }
+  .print-only-media { display: flex !important; }
+}
+
 .print-project-note { display: none; }
 @media print {
   /* Keep the skills table and four application cards on the same A4 page with balanced distribution. */
