@@ -30,6 +30,15 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   // Avoid opening print preview while the higher-resolution posters are loading.
+  const originalTitle = document.title;
+  const printTitle = "포트폴리오_이정훈";
+  window.addEventListener("beforeprint", () => {
+    document.title = printTitle;
+  });
+  window.addEventListener("afterprint", () => {
+    document.title = originalTitle;
+  });
+
   const printBtn = document.getElementById("print");
   if (printBtn) {
     printBtn.addEventListener("click", async () => {
@@ -41,8 +50,10 @@ document.addEventListener("DOMContentLoaded", () => {
           Promise.all(thumbnailReady),
           new Promise(resolve => { timeout = setTimeout(resolve, 8000); })
         ]);
+        document.title = printTitle;
         window.print();
       } finally {
+        document.title = originalTitle;
         clearTimeout(timeout);
         printBtn.disabled = false;
       }
