@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 60" width="280" height="60">
+  <defs>
+    <linearGradient id="brils-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D4ED8" />
+      <stop offset="100%" stop-color="#1E3A8A" />
+    </linearGradient>
+  </defs>
+  <rect width="280" height="60" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(14, 12)">
+    <rect width="36" height="36" rx="8" fill="url(#brils-grad)"/>
+    <path d="M11 10h8.5a4.5 4.5 0 0 1 3.4 7.4A4.8 4.8 0 0 1 20 26H11V10zm4 3.5v3h4a1.5 1.5 0 0 0 0-3h-4zm0 6v3.5h4.5a1.8 1.8 0 0 0 0-3.5H15z" fill="#FFFFFF"/>
+  </g>
+  <text x="58" y="27" font-family="'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" fill="#0F172A" letter-spacing="0.4">BRILS</text>
+  <rect x="116" y="15" width="102" height="17" rx="4" fill="#1D4ED8"/>
+  <text x="167" y="27" font-family="'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.6">SYSTEM R&amp;D</text>
+  <text x="58" y="46" font-family="'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#64748B">로봇·자동차 검사설비 제어</text>
+</svg>

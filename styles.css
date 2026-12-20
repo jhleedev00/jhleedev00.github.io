@@ -3549,12 +3549,30 @@ body {
 .profile-experience { grid-column: 1 / -1; min-width: 0; scroll-margin-top: 124px; }
 .profile-experience .experience-card { padding: 20px; }
 .profile-experience-title { font-size: 20px; margin: 0 0 16px; }
+.profile-experience .exp-item + .exp-item { margin-top: 18px; padding-top: 18px; border-top: 1px dashed var(--border); }
 .profile-experience .exp-desc { margin-bottom: 0; }
+@media screen and (max-width: 640px) {
+  .profile-experience .experience-card { padding: 16px; }
+  .profile-experience .exp-header { flex-direction: column; align-items: flex-start; gap: 6px; padding-bottom: 10px; margin-bottom: 10px; }
+  .profile-experience .exp-logo-link { height: 42px; padding: 4px 10px; }
+  .profile-experience .exp-company-logo { max-height: 30px; max-width: 112px; }
+  .profile-experience .exp-company { font-size: 16px; }
+  .profile-experience .exp-item + .exp-item { margin-top: 16px; padding-top: 16px; }
+}
 @media print {
   #experience.profile-experience { break-before: auto !important; page-break-before: auto !important; margin: 0 !important; }
-  .profile-experience .experience-card { padding: 3mm !important; break-inside: avoid; }
-  .profile-experience-title { font-size: 10pt; margin-bottom: 2mm; }
-  .profile-experience .exp-desc { font-size: 7.5pt; line-height: 1.4; }
+  .profile-experience .experience-card { padding: 2.5mm 3.5mm !important; break-inside: avoid; }
+  .profile-experience-title { font-size: 10pt; margin-bottom: 1.5mm; }
+  .profile-experience .exp-item + .exp-item { margin-top: 2mm; padding-top: 2mm; border-top: 1px solid var(--border); }
+  .profile-experience .exp-header { padding-bottom: 1.2mm; margin-bottom: 1.2mm; align-items: center; flex-wrap: nowrap; gap: 3mm; }
+  .profile-experience .exp-company-group { gap: 2.5mm; flex-wrap: nowrap; min-width: 0; }
+  .profile-experience .exp-logo-link { height: 9mm; padding: 0.8mm 1.8mm; border-radius: 1.5mm; flex-shrink: 0; }
+  .profile-experience .exp-company-logo { max-height: 7mm; max-width: 28mm; }
+  .profile-experience .exp-company { font-size: 9.5pt; margin: 0; }
+  .profile-experience .exp-dept,
+  .profile-experience .exp-company-sub,
+  .profile-experience .exp-period { font-size: 7.5pt; white-space: nowrap; }
+  .profile-experience .exp-desc { font-size: 8.2pt !important; line-height: 1.42 !important; }
 }
 .gpa-card-link { display: block; color: inherit; text-decoration: none; }
 .gpa-card-link:focus-visible { outline: 3px solid #1d4ed8; outline-offset: 4px; }
@@ -3717,9 +3735,9 @@ body {
   .credentials-grid .edu-item { margin-bottom: 3mm; }
   .credentials-grid .edu-item strong { font-size: 9pt; }
   .credentials-grid .edu-sub, .credentials-grid .edu-meta { font-size: 8pt !important; line-height: 1.5 !important; margin-bottom: 0; }
-  #profile .profile-experience .experience-card { padding: 4mm !important; }
-  #profile .profile-experience-title { font-size: 12pt; margin-bottom: 3mm; }
-  #profile .profile-experience .exp-desc { font-size: 9pt; line-height: 1.5; }
+  #profile .profile-experience .experience-card { padding: 2.5mm 3.5mm !important; }
+  #profile .profile-experience-title { font-size: 10.5pt; margin-bottom: 1.5mm; }
+  #profile .profile-experience .exp-desc { font-size: 8.2pt !important; line-height: 1.42 !important; }
 }
 
 .edu-item > .edu-institution {
@@ -4232,12 +4250,16 @@ body {
   }
   #projects .case-point p, #projects .point-item-easy p,
   #projects .project-lead, #projects .featured-detail-heading p,
-  .section-desc, #profile .exp-desc,
+  .section-desc,
   #profile .credentials-grid .edu-item strong,
   #profile .credentials-grid .edu-sub, #profile .credentials-grid .edu-meta,
   #profile .contact-list, #profile .contact-list a, #profile .contact-list strong {
     font-size: 10pt !important;
     line-height: 1.6 !important;
+  }
+  #profile .exp-desc {
+    font-size: 8.2pt !important;
+    line-height: 1.42 !important;
   }
   #projects .media-caption, #projects .featured-media figcaption,
   #projects .project-meta, #projects .project-role-badge,
